@@ -43,3 +43,15 @@ const validator = new Validation();
 const cpf = validator.cpf('435.327.820-73');
 console.log(cpf); // true
 ```
+
+### CNPJ
+
+It just takes a string from the CNPJ and returns ```true``` if accepted.
+
+Regex: ```^\d{2}\.\d{3}\.\d{3}\/\d{4}\-\d{2}$```
+
+```js
+const validator = new Validation();
+const cnpj = validator.cnpj('74.462.024/0001-07');
+console.log(cnpj); // true
+```
