@@ -32,3 +32,14 @@ console.log(password); // true
 
 The method will return ```true``` if the entered password matches the specifications, otherwise it will return an object with status and error message.
 
+### CPF
+
+It just takes a string from the CPF and returns ```true``` if accepted.
+
+Regex: ```^\d{3}\.\d{3}\.\d{3}-\d{2}$```
+
+```js
+const validator = new Validation();
+const cpf = validator.cpf('435.327.820-73');
+console.log(cpf); // true
+```
