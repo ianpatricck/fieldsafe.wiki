@@ -32,6 +32,19 @@ console.log(password); // true
 
 The method will return ```true``` if the entered password matches the specifications, otherwise it will return an object with status and error message.
 
+### CEP
+
+It just takes a string from the CEP and returns ```true``` if accepted.
+Note that the function will only validate the CEP format
+
+Regex: ```^\d{5}\-\d{3}$```
+
+```js
+const validator = new Validation();
+const cep = validator.cep('58081-390');
+console.log(cep); // true
+```
+
 ### CPF
 
 It just takes a string from the CPF and returns ```true``` if accepted.
