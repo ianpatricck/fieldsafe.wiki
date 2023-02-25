@@ -10,3 +10,10 @@ This project still has few resources and tools for manipulation, new resources w
 - [x] CPF
 - [x] CNPJ
 - [x] CEP
+
+## Sanitization
+
+- ```add_slashes```
+- ```escape_special_chars```
+- ```remove_numeric```
+- ```remove_special_chars```
