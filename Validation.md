@@ -12,3 +12,23 @@ const isEmail = validator.email('guest@test.com');
 console.log(isEmail); // true
 ```
 
+### Password
+
+The password validation method takes two parameters, the first one will be the password string and the second one will be an object containing validation options.
+
+```js
+const validator = new Validation();
+const password = validator.password('My#password2', {
+    min: 8,
+    max: 16,
+    special_chars: true,
+    numbers: true,
+    lowercase_quantity: 1,
+    uppercase_quantity: 1,
+});
+
+console.log(password); // true
+```
+
+The method will return ```true``` if the entered password matches the specifications, otherwise it will return an object with status and error message.
+
