@@ -5,7 +5,7 @@ Add backslash when contains quote, backslash, apostrophe.
 
 ```js
 const sanitization = new Sanitization();
-let output = sanitization.add_slashes('Hello'World');
+let output = sanitization.add_slashes("Hello'World");
 console.log(output); // Hello\'World 
 ```
 
