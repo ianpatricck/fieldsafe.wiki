@@ -1,4 +1,4 @@
-The Mascara class will represent a dynamic and more intuitive way of validating data, with methods that will allow you to visualize the combination in real time.
+The Mask class will represent a dynamic and more intuitive way of validating data, with methods that will allow you to visualize the combination in real time.
 
 ### fmatch
 
