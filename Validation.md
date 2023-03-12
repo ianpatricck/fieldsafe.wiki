@@ -32,18 +32,23 @@ console.log(password); // true
 
 The method will return ```true``` if the entered password matches the specifications, otherwise it will return an object with status and error message.
 
-### CEP
+### Zip Code 
 
-It just takes a string from the CEP and returns ```true``` if accepted.
-Note that the function will only validate the CEP format
-
-Regex: ```^\d{5}\-\d{3}$```
+It just takes a string from the Zip Code and returns ```true``` if accepted.
+Note that the function will only validate the Zip Code format
 
 ```js
 const validator = new Validation();
-const cep = validator.cep('58081-390');
+const cep = validator.zipcode_br('58081-390');
 console.log(cep); // true
 ```
+
+available options:
+
+- ```zipcode_br```
+- ```zipcode_ar```
+- ```zipcode_us```
+- ```zipcode_ca```
 
 ### CPF
 
