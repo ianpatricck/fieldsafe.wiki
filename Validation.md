@@ -73,3 +73,12 @@ const validator = new Validation();
 const cnpj = validator.cnpj('74.462.024/0001-07');
 console.log(cnpj); // true
 ```
+
+### Phone number
+
+```js
+console.log(validator.phone_br('(12) 34567-8901'));    // true
+console.log(validator.phone_us('(123) 123-4567'));     // true
+console.log(validator.phone_ca('+1 234 567-8901'));    // true
+console.log(validator.phone_ar('(123) 12 123-4567'));  // true
+```
