@@ -82,3 +82,21 @@ console.log(validator.phone_us('(123) 123-4567'));     // true
 console.log(validator.phone_ca('+1 234 567-8901'));    // true
 console.log(validator.phone_ar('(123) 12 123-4567'));  // true
 ```
+
+### Credit card
+
+```js
+const validator = new Validation();
+let isMastercard = validator.mastercard('5234816933291409');
+
+console.log(isMastercard);  // true
+```
+
+available functions:
+
+- ```mastercard()```
+- ```visa()```
+- ```american_express()```
+- ```elo()```
+- ```hiper_card()```
+
