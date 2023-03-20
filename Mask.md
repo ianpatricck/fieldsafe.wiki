@@ -1,5 +1,23 @@
 The Mask class will represent a dynamic and more intuitive way of validating data, with methods that will allow you to visualize the combination in real time.
 
+### Masks by input
+
+To get a view of how an input can be masked, set the ```fs-mask``` attribute:
+
+```html
+<form name="myform" onsubmit="submitForm(event)">
+    <input type="text" name="phone" placeholder="(99) 99999-8888" fs-mask="(##) #####-####"/>
+</form>
+```
+
+the "#" will mean 'any character' that can be allocated in this space, and then when typing the input, the value will adjust according to the format.
+
+After doing this, we must pass our form to the class constructor.
+
+```js
+const mask = new Mask(document.forms.myform);
+```
+
 ### fmatch
 
 The ```fmatch``` function will handle the data from the passed inputs according to the configuration you want.
@@ -54,3 +72,5 @@ function submitForm(e) {
     });
 }
 ```
+
+
