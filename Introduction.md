@@ -9,7 +9,7 @@ This project still has few resources and tools for manipulation, new resources w
 - [x] Password
 - [x] CPF
 - [x] CNPJ
-- [x] CEP
+- [x] Zip code
 
 ## Sanitization
 
