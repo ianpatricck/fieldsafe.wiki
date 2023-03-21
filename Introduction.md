@@ -10,6 +10,8 @@ This project still has few resources and tools for manipulation, new resources w
 - [x] CPF
 - [x] CNPJ
 - [x] Zip code
+- [x] Phone number
+- [x] Credit card
 
 ## Sanitization
 
