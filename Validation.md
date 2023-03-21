@@ -100,3 +100,15 @@ available functions:
 - ```elo()```
 - ```hiper_card()```
 
+### IPV4 and IPV6
+
+```js
+const validator = new Validation();
+
+const ipv4 = document.forms.myform.ipv4.value;
+const ipv6 = document.forms.myform.ipv6.value;
+
+console.log(validator.ipv4(ipv4));
+console.log(validator.ipv6(ipv6));
+```
+
