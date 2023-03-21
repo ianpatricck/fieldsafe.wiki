@@ -12,6 +12,8 @@ This project still has few resources and tools for manipulation, new resources w
 - [x] Zip code
 - [x] Phone number
 - [x] Credit card
+- [x] ipv4
+- [x] ipv6
 
 ## Sanitization
 
